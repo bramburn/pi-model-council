@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived.** pi is no longer maintained — development has moved to [qi](https://github.com/bramburn/qi).
+
 # model-council
 
 Pi extension for multi-model coding decisions via OpenRouter.
